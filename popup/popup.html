@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobAutoFill Pro</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="popup-container">
+        <header>
+            <div class="header-top">
+                <img src="../assets/icons/icon32.png" alt="Logo" class="logo">
+                <h1>JobAutoFill Pro</h1>
+                <label class="switch">
+                    <input type="checkbox" id="masterToggle" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <div class="actions">
+                <button id="scanBtn" class="primary w-full">Scan Page</button>
+            </div>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Scanning form fields...</p>
+            </div>
+
+            <div id="results" class="hidden">
+                <div class="results-header">
+                    <span>Detected Fields (<span id="fieldCount">0</span>)</span>
+                </div>
+                <ul id="fieldsList" class="fields-list">
+                    <!-- Javascript will populate this -->
+                </ul>
+                <button id="fillBtn" class="success w-full mt-3">Fill Selected</button>
+            </div>
+
+            <div id="empty-state" class="empty-state hidden">
+                <p>No form fields detected.</p>
+                <p class="text-sm">Make sure you are on a page with a job application form.</p>
+            </div>
+
+            <div id="error-state" class="empty-state hidden">
+                <p>Cannot scan this page.</p>
+                <p class="text-sm">Extension cannot access internal Chrome pages or Chrome Web Store.</p>
+            </div>
+        </main>
+
+        <footer>
+            <a href="#" id="openOptions">Open Profile Settings</a>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>

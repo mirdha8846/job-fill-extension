@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobAutoFill Pro - Options</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>JobAutoFill Pro Settings</h1>
+            <div class="header-actions">
+                <button id="importBtn" class="secondary">Import JSON</button>
+                <button id="exportBtn" class="secondary">Export JSON</button>
+                <button id="clearBtn" class="danger">Clear All Data</button>
+                <p class="privacy-badge">🔒 Your data never leaves your browser</p>
+                <input type="file" id="importFile" accept=".json" style="display:none">
+            </div>
+        </header>
+
+        <main>
+            <nav class="tabs">
+                <button type="button" class="tab-btn active" data-tab="personal">Personal</button>
+                <button type="button" class="tab-btn" data-tab="education">Education</button>
+                <button type="button" class="tab-btn" data-tab="professional">Professional</button>
+                <button type="button" class="tab-btn" data-tab="custom">Custom & Documents</button>
+            </nav>
+
+            <form id="profileForm">
+                <!-- Personal Tab -->
+                <section id="personal" class="tab-pane active">
+                    <h2>Personal Information</h2>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" name="personal.firstName" />
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" name="personal.lastName" />
+                        </div>
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" name="personal.fullName" />
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" name="personal.email" />
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" name="personal.phone" />
+                        </div>
+                        <div class="form-group">
+                            <label>Date of Birth</label>
+                            <input type="date" name="personal.dob" />
+                        </div>
+                        <div class="form-group">
+                            <label>Gender</label>
+                            <select name="personal.gender">
+                                <option value="">Select...</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                                <option value="Prefer not to say">Prefer not to say</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Nationality</label>
+                            <input type="text" name="personal.nationality" />
+                        </div>
+                        <div class="form-group">
+                            <label>Current Address</label>
+                            <input type="text" name="personal.address" />
+                        </div>
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" name="personal.city" />
+                        </div>
+                        <div class="form-group">
+                            <label>State</label>
+                            <input type="text" name="personal.state" />
+                        </div>
+                        <div class="form-group">
+                            <label>Country</label>
+                            <input type="text" name="personal.country" />
+                        </div>
+                        <div class="form-group">
+                            <label>Zip/Postal Code</label>
+                            <input type="text" name="personal.zip" />
+                        </div>
+                        <div class="form-group">
+                            <label>LinkedIn URL</label>
+                            <input type="url" name="personal.linkedin" />
+                        </div>
+                        <div class="form-group">
+                            <label>GitHub URL</label>
+                            <input type="url" name="personal.github" />
+                        </div>
+                        <div class="form-group">
+                            <label>Portfolio URL</label>
+                            <input type="url" name="personal.portfolio" />
+                        </div>
+                        <div class="form-group">
+                            <label>Resume URL (Google Drive / Notion link)</label>
+                            <input type="url" name="personal.resumeUrl" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Education Tab -->
+                <section id="education" class="tab-pane">
+                    <h2>Education</h2>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>College / University Name</label>
+                            <input type="text" name="education.collegeName" />
+                        </div>
+                        <div class="form-group">
+                            <label>Degree (e.g. B.Tech)</label>
+                            <input type="text" name="education.degree" />
+                        </div>
+                        <div class="form-group">
+                            <label>Stream / Branch (e.g. CSE)</label>
+                            <input type="text" name="education.stream" />
+                        </div>
+                        <div class="form-group">
+                            <label>Graduation Year</label>
+                            <input type="text" name="education.graduationYear" />
+                        </div>
+                        <div class="form-group">
+                            <label>CGPA / Percentage</label>
+                            <input type="text" name="education.cgpa" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Professional Tab -->
+                <section id="professional" class="tab-pane">
+                    <h2>Professional Information</h2>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Recent Title / Internship Role</label>
+                            <input type="text" name="professional.currentTitle" />
+                        </div>
+                        <div class="form-group">
+                            <label>Years of Experience (can be 0)</label>
+                            <input type="text" name="professional.experience" />
+                        </div>
+                        <div class="form-group">
+                            <label>Recent Company / Internship Site</label>
+                            <input type="text" name="professional.currentCompany" />
+                        </div>
+                        <div class="form-group">
+                            <label>Current CTC (or Stipend)</label>
+                            <input type="text" name="professional.currentCTC" />
+                        </div>
+                        <div class="form-group">
+                            <label>Expected CTC</label>
+                            <input type="text" name="professional.expectedCTC" />
+                        </div>
+                        <div class="form-group">
+                            <label>Notice Period</label>
+                            <select name="professional.noticePeriod">
+                                <option value="">Select...</option>
+                                <option value="Immediate">Immediate</option>
+                                <option value="15 days">15 Days</option>
+                                <option value="30 days">30 Days</option>
+                                <option value="60 days">60 Days</option>
+                                <option value="90 days">90 Days</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Willing to Relocate</label>
+                            <select name="professional.relocate">
+                                <option value="">Select...</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width" style="margin-top: 1.5rem;">
+                            <label>Internship Details / Work Experience (3-4 points)</label>
+                            <textarea name="professional.internshipDetails" rows="4"
+                                placeholder="• Developed X using Y&#10;• Optimized Z by 20%"></textarea>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Custom/Documents Tab -->
+                <section id="custom" class="tab-pane">
+                    <h2>Cover Letter / About You</h2>
+                    <div class="form-group full-width">
+                        <label>Cover Letter Template</label>
+                        <textarea name="documents.coverLetter" rows="10"></textarea>
+                    </div>
+                </section>
+
+            </form>
+            <div class="fixed-actions">
+                <span id="saveStatus"></span>
+                <button type="button" id="saveBtn" class="primary">Save All Settings</button>
+            </div>
+        </main>
+    </div>
+    <script src="options.js"></script>
+</body>
+
+</html>
